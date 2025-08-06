@@ -20,8 +20,8 @@ class CheckSpeed():
         time.sleep(38)
         self.up = self.driver.find_element(By.XPATH,value='//*[@id="container"]/div[1]/div[3]/div/div/div/div[2]/div[2]/div/div[4]/div/div[3]/div/div/div[2]/div[1]/div[1]/div/div[2]/span').text
         self.dwn = self.driver.find_element(By.XPATH,value='//*[@id="container"]/div[1]/div[3]/div/div/div/div[2]/div[2]/div/div[4]/div/div[3]/div/div/div[2]/div[1]/div[2]/div/div[2]/span').text
-        print(self.dwn)
-        print(self.up)
+        print(f"Download Speed: {self.dwn}")
+        print(f"Upload Speed: {self.up}")
 
 
 
